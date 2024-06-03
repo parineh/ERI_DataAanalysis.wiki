@@ -1,5 +1,12 @@
 The projects listed below are part of the data analysis initiative at the Electronic Research Institute for the Tehran Traffic Control Company. Due to the confidentiality agreement, only limited aspects and results of these projects will be discussed.
 
-#
+# Impact of Traffic Equipment on Accidents
+The dataset used for this analysis includes features as shown in the image below:
+![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/40c1cf68-4f4e-4aa1-ba57-45322460f5a4)
+
+please note, sone terms used in this table should be translated into English, such as:
+Hooshmand: Adaptive traffic controller, Barnameh Pazir: Pretimed traffic controller, Cheshmakzan: Flasher, etc.
+
+
 
 
