@@ -36,10 +36,17 @@ While the details may not be presented, the analysis shows that the traffic acci
 
 
 
-# 2) Traffic Accident Estimation: Using Real Data
-In another project, we integrated the features mentioned in the first table with data obtained from the Traffic Accident Commission. This additional data includes information such as location, time of day, light conditions, road type, type of vehicle, type of driver's license, and more.
+# 2) Traffic Accident Estimation Based on Temporal and Dynamic Factors
 
-The purpose of this project is to understand how spatial and temporal parameters affect the number of accidents.
+This research topic aims to develop a predictive model for estimating the number of traffic accidents in a given region. The model considers two main types of factors:
+
+- Constant Factors: These are attributes of the region that remain relatively stable over time, such as the presence of traffic control equipment, road infrastructure, and safety measures.
+
+- Dynamic Factors: These are variables that can change over short periods, such as weather conditions (e.g., rain, fog, snow) and momentary traffic volume (e.g., congestion, fluctuations in vehicle flow).
+
+By analyzing both constant and dynamic factors, the goal is to create a comprehensive model that captures the multifaceted nature of traffic accident occurrence. 
+
+We integrated the features mentioned in the first table with data obtained from the Traffic Accident Commission. This additional data includes information such as location, time of day, light conditions, road type, type of vehicle, type of driver's license, and more. The purpose of this project is to understand how constant and temporal parameters affect the number of accidents.
 
 The models used for the analysis include Naive-Bayes, ANN, and decision tree. Below is an example of one of the models used for the analysis.
 
