@@ -62,11 +62,7 @@ These categorizations help in evaluating the accuracy of the software's predicti
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/86e5f690-4f99-4c02-85d9-9a3aad0106dd)
 
 # 3) Predicting Future Accidents: Integrating Constant and Dynamic Factors
-In another project, we integrated the features mentioned in the first table with data obtained from the Traffic Accident Commission. This additional data includes information such as location, time of day, light conditions, road type, type of vehicle, type of driver's license, and more.
-
-The purpose of this project is to understand how spatial and temporal parameters affect the number of accidents.
-
-The models used for the analysis include Naive-Bayes, ANN, and decision tree. Below is an example of one of the models used for the analysis. 
+Building upon the insights obtained from the preceding sections, this phase of the project focuses on utilizing temporary data, including weather conditions alongside additional contextual information such as momentary traffic volume, to forecast the type and location of forthcoming accidents across the city. This holistic approach aims to enhance our ability to proactively mitigate risks and implement targeted safety measures to prevent accidents in the city.
 
 ![_Accidents_RealFull](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/f49bab11-b2bf-46a1-bb91-f465a5e5c25d)
 
