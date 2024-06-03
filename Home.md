@@ -54,4 +54,10 @@ These categorizations help in evaluating the accuracy of the software's predicti
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/7c3c5813-5d7d-4e3f-9e4c-f5f530400a90)
 
 # 3) Next Accident Prediction
-Using the data explained in the previous sections, this phase of the project aimed at using temporary data (and additional data such as weather type) to prediction of the type and location of next accident.
+Using the features explained in the previous sections, this phase of the project aimed at using this temporary data (and additional data such as weather type) to predict the type and location of the next accident in 22 regions of Tehran. 
+
+![_Accidents_RealFull](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/f49bab11-b2bf-46a1-bb91-f465a5e5c25d)
+
+![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/b0f25ae4-1644-4174-8170-2cb9d9327537)
+
+
