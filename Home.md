@@ -59,6 +59,7 @@ In the regions mentioned, the number of accidents can be categorized into one of
 
 These categorizations help in evaluating the accuracy of the software's predictions and understanding the effectiveness of traffic management strategies in different regions. If the actual accident rates are consistently higher or lower than the estimates, it may indicate areas where further investigation and intervention are needed.
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/7c3c5813-5d7d-4e3f-9e4c-f5f530400a90)
+![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/86e5f690-4f99-4c02-85d9-9a3aad0106dd)
 
 # 3) Next Accident Prediction
 Using the features explained in the previous sections, this phase of the project aimed at using this temporary data (and additional data such as weather type) to predict the type and location of the next accident in 22 regions of Tehran. 
