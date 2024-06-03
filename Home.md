@@ -2,7 +2,8 @@ The projects listed below are part of the data analysis initiative at the Electr
 
 # Impact of Traffic Equipment on Accidents
 The dataset used for this analysis includes features as shown in the image below:
-![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/40c1cf68-4f4e-4aa1-ba57-45322460f5a4)
+
+![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/9526bba6-019e-41dc-a3ed-00c5cbca44f4)
 
 please note, sone terms used in this table should be translated into English, such as:
 Hooshmand: Adaptive traffic controller, Barnameh Pazir: Pretimed traffic controller, Cheshmakzan: Flasher, etc.
