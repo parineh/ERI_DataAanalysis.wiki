@@ -61,8 +61,12 @@ These categorizations help in evaluating the accuracy of the software's predicti
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/7c3c5813-5d7d-4e3f-9e4c-f5f530400a90)
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/86e5f690-4f99-4c02-85d9-9a3aad0106dd)
 
-# 3) Next Accident Prediction
-Using the features explained in the previous sections, this phase of the project aimed at using this temporary data (and additional data such as weather type) to predict the type and location of the next accident in 22 regions of Tehran. 
+# 3) Predicting Future Accidents: Integrating Constant and Dynamic Factors
+In another project, we integrated the features mentioned in the first table with data obtained from the Traffic Accident Commission. This additional data includes information such as location, time of day, light conditions, road type, type of vehicle, type of driver's license, and more.
+
+The purpose of this project is to understand how spatial and temporal parameters affect the number of accidents.
+
+The models used for the analysis include Naive-Bayes, ANN, and decision tree. Below is an example of one of the models used for the analysis. 
 
 ![_Accidents_RealFull](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/f49bab11-b2bf-46a1-bb91-f465a5e5c25d)
 
