@@ -53,9 +53,9 @@ The models used for the analysis include Naive-Bayes, ANN, and decision tree. Be
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/6618dfac-9040-4273-baf0-01cff860a2fc)
 
 In the regions mentioned, the number of accidents can be categorized into one of the following three states:
-- Blue: The actual number of accidents matches the software's estimate.
-- Red: The actual number of accidents is higher than the software's estimate.
-- Green: The actual number of accidents is lower than the software's estimate.
+- Blue: The actual number of accidents matches the model's estimate.
+- Red: The actual number of accidents is higher than the model's estimate.
+- Green: The actual number of accidents is lower than the model's estimate.
 
 These categorizations help in evaluating the accuracy of the software's predictions and understanding the effectiveness of traffic management strategies in different regions. If the actual accident rates are consistently higher or lower than the estimates, it may indicate areas where further investigation and intervention are needed.
 ![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/7c3c5813-5d7d-4e3f-9e4c-f5f530400a90)
@@ -64,8 +64,10 @@ These categorizations help in evaluating the accuracy of the software's predicti
 # 3) Predicting Future Accidents: Integrating Constant and Dynamic Factors
 Building upon the insights obtained from the preceding sections, this phase of the project focuses on utilizing temporary data, including weather conditions alongside additional contextual information such as momentary traffic volume, to forecast the type and location of forthcoming accidents across the city. This holistic approach aims to enhance our ability to proactively mitigate risks and implement targeted safety measures to prevent accidents in the city.
 
+This image shows the prediction of the model for the sequence of the next accidents in the next 15 minutes, based on the dynamic information of the traffic, date/time, and weather. 
+
 ![_Accidents_RealFull](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/f49bab11-b2bf-46a1-bb91-f465a5e5c25d)
 
-![image](https://github.com/parineh/ERI_DataAanalysis/assets/88362316/b0f25ae4-1644-4174-8170-2cb9d9327537)
+
 
 
